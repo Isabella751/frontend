@@ -1,5 +1,7 @@
+import { BotaoPadrao } from '../../components/BotaoPadrao';
 import { Container } from '../../components/Container';
-import { Home } from '../../components/Home';
+import { InputPadrao } from '../../components/InputPadrao';
+import { MainForm } from '../../MainForm';
 
 export function Home() {
   return (
@@ -8,9 +10,10 @@ export function Home() {
       <h1>Olá da Home</h1>
       </Container>
 
-      <Home>
-    Clique aqui
-    <Home />
+      <BotaoPadrao>Clique aqui</BotaoPadrao>
+      <InputPadrao />
+
+      <MainForm />
 
       </>
    

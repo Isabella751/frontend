@@ -6,8 +6,6 @@
     display: flex;
     flex-direction: column;
     gap: 1.875rem;
-    background: var(--cor-primaria);
-    color: var(--cor-texto-contraste);
 }
 
 @media (max-width: 37.5rem) {
