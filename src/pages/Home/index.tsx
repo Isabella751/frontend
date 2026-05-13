@@ -7,13 +7,11 @@ export function Home() {
   return (
     <>
       <Container>
-      <h1>Olá da Home</h1>
+      <MainForm />
       </Container>
 
-      <BotaoPadrao>Clique aqui</BotaoPadrao>
-      <InputPadrao />
 
-      <MainForm />
+      
 
       </>
    
